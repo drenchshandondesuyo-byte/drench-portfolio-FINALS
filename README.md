@@ -159,3 +159,32 @@ Butuan City, Philippines
 ---
 
 *Developed as an IT 110 Final Project.*
+## Screenshots
+
+### Desktop — Public Portfolio
+
+![Homepage](screenshots/01-homepage-hero.png)
+
+![About Section](screenshots/02-about.png)
+
+![Skills Section](screenshots/03-skills.png)
+
+![Projects Section](screenshots/04-projects.png)
+
+![Contact Section](screenshots/05-contact.png)
+
+### Admin Dashboard
+
+![Admin Dashboard](screenshots/06-admin-dashboard.png)
+
+![Manage Projects](screenshots/07-manage-projects.png)
+
+### Mobile Responsiveness
+
+![Mobile Homepage](screenshots/08-mobile-homepage.png)
+
+![Mobile Navigation](screenshots/09-mobile-navigation.webp)
+
+![Mobile Admin Dashboard](screenshots/10-mobile-dashboard.webp)
+
+![Mobile Manage Projects](screenshots/11-mobile-manage-projects.webp)
